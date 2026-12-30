@@ -4,7 +4,7 @@ Deloitte AI transformation consultant in Montréal, working on **applied AI**: f
 
 ```text
 by day    → AI strategy and solutions for banks, government and health systems
-by night  → agents, MCP tools and evals that I use myself
+by night  → agents, MCP tools and evals that I use for myself and my family, also making burritos or quesadillas
 ```
 
 ---
