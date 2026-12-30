@@ -1,6 +1,6 @@
 # Hi, I'm Mohamed 👋
 
-AI transformation consultant in Montréal, working on **applied AI**: finding the real problem and shipping AI systems that solve it.
+Deloitte AI transformation consultant in Montréal, working on **applied AI**: finding the real problem and shipping AI systems that solve it.
 
 ```text
 by day    → AI strategy and solutions for banks, government and health systems
