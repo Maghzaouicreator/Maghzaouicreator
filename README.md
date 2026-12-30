@@ -1,11 +1,10 @@
 # Hi, I'm Mohamed 👋
 
-AI transformation consultant in Montréal, moving toward **Forward Deployed Engineering**: sitting with a customer, finding the real problem, and shipping the AI system that solves it.
+AI transformation consultant in Montréal, working on **applied AI**: finding the real problem and shipping AI systems that solve it.
 
 ```text
 by day    → AI strategy and solutions for banks, government and health systems
 by night  → agents, MCP tools and evals that I use myself
-next      → Forward Deployed / Applied AI engineering
 ```
 
 ---
